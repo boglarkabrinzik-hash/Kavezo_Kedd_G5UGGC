@@ -1,0 +1,6 @@
+@Kavezo_Kedd_G5UGGC_HostAddress = http://localhost:5016
+
+GET {{Kavezo_Kedd_G5UGGC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Specialty Kávénapló</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="fejlec">
+        <h1>Specialty Kávénapló</h1>
+        <a href="#kavek">Kávék</a>
+        <a href="#naplo">Főzési napló</a>
+        <a href="#eredet">Eredet és időjárás</a>
+    </div>
+
+    <h2 id="kavek">Kávék</h2>
+    <p><input id="szuro" type="text" placeholder="Keresés név, ízjegy vagy eredet szerint" /></p>
+    <div id="arfolyam" class="doboz"></div>
+    <div id="kaveLista"></div>
+
+    <h2 id="naplo">Főzési napló</h2>
+    <div class="doboz">
+        <h3>Új főzés</h3>
+        <p>Kávé: <select id="kave"></select></p>
+        <p>Mód:
+            <select id="mod">
+                <option>V60</option>
+                <option>Chemex</option>
+                <option>AeroPress</option>
+                <option>French Press</option>
+                <option>Espresso</option>
+            </select>
+        </p>
+        <p><input id="adag" type="text" placeholder="Dózis (g), pl. 15" /></p>
+        <p><input id="viz" type="text" placeholder="Víz (g), pl. 250" /></p>
+        <p><input id="ido" type="text" placeholder="Idő (mp), pl. 180" /></p>
+        <p><input id="tds" type="text" placeholder="TDS %, pl. 1.35 (nem kötelező)" /></p>
+        <p><input id="ertekeles" type="text" placeholder="Értékelés 1–10" /></p>
+        <p><button id="mentesGomb">Mentés</button></p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Dátum</th>
+                <th>Kávé</th>
+                <th>Mód</th>
+                <th>Dózis (g)</th>
+                <th>Víz (g)</th>
+                <th>Idő (mp)</th>
+                <th>TDS</th>
+                <th>Értékelés</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="tb_naplo"></tbody>
+    </table>
+
+    <h2 id="eredet">Eredet és időjárás a farmokon</h2>
+    <div id="idojarasLista"></div>
+
+    <script src="hozott.js"></script>
+    <script src="vizsga.js"></script>
+</body>
+</html>

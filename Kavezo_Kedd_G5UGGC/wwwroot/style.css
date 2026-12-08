@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f1ea;
+    color: #2b1d14;
+    margin: 0;
+    padding: 0 30px 30px 30px;
+}
+
+.fejlec {
+    background-color: #5a3420;
+    color: white;
+    padding: 10px 30px;
+    margin: 0 -30px 20px -30px;
+}
+
+.fejlec h1 {
+    display: inline;
+    margin-right: 30px;
+}
+
+.fejlec a {
+    color: white;
+    margin-right: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+h2 {
+    border-left: 6px solid #8b4513;
+    padding-left: 10px;
+    margin-top: 30px;
+}
+
+input, select {
+    padding: 6px;
+    border: 1px solid #ccb8a6;
+    border-radius: 5px;
+    width: 300px;
+}
+
+button {
+    background-color: #8b4513;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c8814a;
+}
+
+.doboz {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+}
+
+.kartya {
+    display: inline-block;
+    vertical-align: top;
+    width: 260px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin: 0 15px 15px 0;
+}
+
+.pont {
+    float: right;
+    font-size: 24px;
+    font-weight: bold;
+    color: #8b4513;
+}
+
+.halvany {
+    color: #7a6656;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #5a3420;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fbf6f1;
+}
